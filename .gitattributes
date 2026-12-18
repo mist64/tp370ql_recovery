@@ -1,0 +1,4 @@
+drivers/** -text -diff
+*.tar.xz binary
+*.cmd text eol=lf
+*.ini text eol=lf
